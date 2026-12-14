@@ -2,7 +2,7 @@
 
 A premium, production-ready personal portfolio for **Rajeshwari Ranjeet Dhavale**, SAP Datasphere Analyst at Capgemini, Mumbai. The site presents her data modeling and integration work through a dark, glass-and-gradient design, an animated data architecture hero, and four interactive case studies.
 
-**Live site:** <https://rajeshwari-portfolio-rouge.vercel.app>
+**Live site:** <https://rajeshwaridhavale.vercel.app>
 
 **Live sections:** Hero · About · Technical Skills · Experience · Featured Projects · Education & Certifications · Contact · Footer
 
